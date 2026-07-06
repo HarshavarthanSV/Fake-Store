@@ -1,0 +1,368 @@
+/* GLOBAL */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top, #1e1e2f, #121212);
+  color: #fff;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  background: rgba(20, 20, 30, 0.8);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.navbar h2 {
+  color: #00f5ff;
+  letter-spacing: 1px;
+}
+
+.nav-links a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #ddd;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #00f5ff;
+}
+
+/* CONTAINER */
+.container {
+  padding: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* TITLE */
+h1 {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 30px;
+  background: linear-gradient(90deg, #00f5ff, #9d4edd);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* FORM (GLASS EFFECT) */
+.form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  padding: 25px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+  margin-bottom: 40px;
+}
+
+/* INPUT */
+.form input {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.1);
+  color: white;
+}
+
+.form input::placeholder {
+  color: #bbb;
+}
+
+/* BUTTON */
+button {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #00f5ff, #9d4edd);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 15px #00f5ff;
+}
+
+/* GRID */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+/* CARD (GLASS + GLOW) */
+.card {
+  background: rgba(255,255,255,0.05);
+  border-radius: 20px;
+  padding: 20px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  transition: 0.3s;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 0 20px #9d4edd;
+}
+
+/* IMAGE */
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+/* TEXT */
+.card h3 {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.card p {
+  color: #ccc;
+}
+
+/* PRICE */
+.card p:nth-child(3) {
+  color: #00f5ff;
+  font-weight: bold;
+}
+
+/* DELETE BUTTON */
+.card button {
+  margin-top: 10px;
+  background: linear-gradient(135deg, #ff4d4f, #ff0000);
+}
+
+.card button:hover {
+  box-shadow: 0 0 15px red;
+}
+
+/* ERROR */
+.error-message {
+  text-align: center;
+  color: #ff4d4f;
+  font-weight: bold;
+}
+
+/* LOADING */
+.status-message {
+  text-align: center;
+  color: #bbb;
+}
+.footer {
+  width: 100%;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+
+  border-top: 1px solid rgba(255,255,255,0.1);
+
+  color: #aaa;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+/* Glow effect on hover */
+.footer:hover {
+  color: #00f5ff;
+  transition: 0.3s;
+}
+.dark {
+  background: #121212;
+  color: white;
+  min-height: 100vh;
+}
+
+.light {
+  background: #f5f5f5;
+  color: black;
+  min-height: 100vh;
+}
+.dark {
+  background: #121212;
+  color: white;
+  min-height: 100vh;
+}
+
+.light {
+  background: #f5f5f5;
+  color: black;
+  min-height: 100vh;
+}
+
+.card {
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+/* TOP CONTROLS */
+.top-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.top-controls input {
+  width: 300px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+/* FORM IMPROVEMENT */
+.form {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.form input {
+  width: 200px;
+}
+
+/* BUTTON ALIGN */
+.form button {
+  height: 40px;
+}
+
+/* CARD GRID */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  padding: 10px;
+}
+
+/* CARD IMPROVE */
+.card {
+  padding: 20px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* 🔥 KEY FIX */
+  height: 100%; /* 🔥 SAME HEIGHT */
+  min-height: 420px; /* 🔥 FORCE UNIFORM SIZE */
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* IMAGE FIX */
+.card img {
+  height: 180px;
+  margin-bottom: 10px;
+}
+
+/* TITLE CENTER */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* CONTAINER */
+.container {
+  padding: 30px;
+}
+.container {
+  margin-top: 30px;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 30px; /* 👈 increase space */
+}
+.top-controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 10px;   /* 👈 NEW */
+  margin-bottom: 30px; /* 👈 increase */
+}
+.login-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #121212, #1e1e2f);
+}
+
+.login-box {
+  width: 350px;
+  padding: 35px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(15px);
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.login-box h1 {
+  margin-bottom: 25px;
+  color: #00bcd4;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.1);
+  color: white;
+}
+
+.login-box input::placeholder {
+  color: #ccc;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #00bcd4;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-box button:hover {
+  background: #0097a7;
+  transform: scale(1.03);
+}
+
+.login-text {
+  margin-top: 15px;
+  color: #bbb;
+}
